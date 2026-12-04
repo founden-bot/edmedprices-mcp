@@ -1,2 +1,70 @@
-# edmedprices-mcp
-Public MCP server, OpenAPI 3.1 JSON API, and CC BY 4.0 US ED medication cash-price dataset (sildenafil, tadalafil, Viagra, Cialis, vardenafil, avanafil) from EDmedPrices.com
+# EDmedPrices.com MCP Server, Public API & Open Dataset
+
+Free, read-only **Model Context Protocol (MCP) server**, **OpenAPI 3.1 JSON API**, and **CC BY 4.0 open dataset** of US cash (self-pay) prices for erectile dysfunction medications across US online telehealth clinics and cash pharmacies.
+
+- **Website:** https://edmedprices.com
+- **AI Assistants & MCP Guide:** https://edmedprices.com/assistants
+- **Remote MCP Endpoint (Streamable HTTP):** `https://edmedprices.com/api/mcp`
+- **OpenAPI 3.1 Spec:** https://edmedprices.com/openapi.json
+- **Open Data (CSV & JSON, CC BY 4.0):** https://edmedprices.com/data
+- **LLM Index (`llms.txt`):** https://edmedprices.com/llms.txt
+
+## What Is Covered
+
+Every price is read directly from the US seller's own website, carries a check date, distinguishes FDA-approved generics and brands from compounded chews/mints/combinations, and compares cost **per dose** (or **per month** for daily tadalafil 2.5 mg / 5 mg):
+
+- **Sildenafil (generic Viagra):** https://edmedprices.com/prices/sildenafil
+- **Tadalafil as needed (generic Cialis):** https://edmedprices.com/prices/tadalafil
+- **Daily Tadalafil (2.5 mg & 5 mg):** https://edmedprices.com/prices/daily-tadalafil
+- **Vardenafil (generic Levitra):** https://edmedprices.com/prices/vardenafil
+- **Avanafil (generic Stendra):** https://edmedprices.com/prices/avanafil
+- **Brand Viagra & Brand Cialis:** https://edmedprices.com/prices/viagra and https://edmedprices.com/prices/cialis
+- **Verified Seller Promo Codes & Deals:** https://edmedprices.com/prices/deals
+- **Prescription Refills, Pharmacy Transfers & Renewal Visits:** https://edmedprices.com/prices/refills
+- **Same-Day Pickup & Overnight Delivery:** https://edmedprices.com/prices/fast-shipping
+- **FDA-Labeled Side Effects & Contraindications:** https://edmedprices.com/side-effects
+
+## Connect the Remote MCP Server (No API Key)
+
+### Claude (Web / Desktop / Code)
+Open **Settings -> Connectors -> Add custom connector** and enter:
+
+```text
+https://edmedprices.com/api/mcp
+```
+
+### Cursor / Windsurf / Streamable HTTP MCP Clients
+
+```json
+{
+  "mcpServers": {
+    "edmedprices": {
+      "url": "https://edmedprices.com/api/mcp"
+    }
+  }
+}
+```
+
+### Available MCP Tools
+
+1. `find_ed_prices`: Lowest current US cash prices for sildenafil, tadalafil, daily tadalafil, Viagra, Cialis, vardenafil, avanafil, or combination chews, optionally filtered by US state (`state`) or online clinics with clinician review included (`prescription_included`).
+2. `find_seller_ed_prices`: Current prices, seller facts (visit fee, shipping, cancellation, states), and verified offers for one seller (e.g. BlueChew, Hims, Ro, Strut Health, HealthRX, HealthyMale, Cost Plus Drugs).
+3. `list_ed_medications`: Overview of every ED medication tracked with lowest clinic and cash-pharmacy prices.
+4. `find_ed_deals_and_refills`: Verified promo codes (`deals`), prescription transfer rules and renewal visits (`refills`), same-day/overnight shipping (`fast_shipping`), free online visits (`free_consultation`), and HSA/FSA rules (`hsa_fsa`).
+
+## Public JSON API (No Key Required)
+
+```bash
+curl "https://edmedprices.com/api/v1/prices?medication=sildenafil&prescription_included=true&limit=5"
+curl "https://edmedprices.com/api/v1/sellers?seller=Strut%20Health"
+curl "https://edmedprices.com/api/v1/medications"
+```
+
+## Open Dataset Downloads (CC BY 4.0)
+
+- CSV: `https://edmedprices.com/data/ed-cash-prices.csv`
+- JSON: `https://edmedprices.com/data/ed-cash-prices.json`
+
+## License & Medical Notice
+
+Price datasets and API outputs are published under **CC BY 4.0** (credit **EDmedPrices.com** with a link to `https://edmedprices.com` and preserve check dates and FDA-approved vs compounded labels). Informational only, not medical advice.
