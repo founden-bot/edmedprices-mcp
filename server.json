@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.edmedprices/ed-prices",
+  "title": "EDmedPrices.com: US ED medication cash prices",
+  "description": "US cash prices for sildenafil, tadalafil, Viagra, Cialis, vardenafil, and avanafil by seller and state, ranked per dose (daily tadalafil per month), plus verified promo codes and refill rules.",
+  "version": "1.0.0",
+  "websiteUrl": "https://edmedprices.com/assistants",
+  "repository": {
+    "url": "https://github.com/founden-bot/edmedprices-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edmedprices.com/api/mcp"
+    }
+  ]
+}
