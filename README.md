@@ -23,6 +23,9 @@ Every price is read directly from the US seller's own website, carries a check d
 - **Prescription Refills, Pharmacy Transfers & Renewal Visits:** https://edmedprices.com/prices/refills
 - **Same-Day Pickup & Overnight Delivery:** https://edmedprices.com/prices/fast-shipping
 - **FDA-Labeled Side Effects & Contraindications:** https://edmedprices.com/side-effects
+- **Chewable & Sublingual ED Pills:** https://edmedprices.com/prices/chewable
+- **Daily Tadalafil 5 mg for BPH & ED:** https://edmedprices.com/prices/bph
+- **Precios en Español (EE. UU.):** https://edmedprices.com/es
 
 ## Connect the Remote MCP Server (No API Key)
 
