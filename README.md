@@ -4,6 +4,7 @@ Free, read-only **Model Context Protocol (MCP) server**, **OpenAPI 3.1 JSON API*
 
 - **Website:** https://edmedprices.com
 - **AI Assistants & MCP Guide:** https://edmedprices.com/assistants
+- **Official MCP Registry:** `com.edmedprices/ed-prices` (verified active at `registry.modelcontextprotocol.io`)
 - **Remote MCP Endpoint (Streamable HTTP):** `https://edmedprices.com/api/mcp`
 - **OpenAPI 3.1 Spec:** https://edmedprices.com/openapi.json
 - **Open Data (CSV & JSON, CC BY 4.0):** https://edmedprices.com/data
