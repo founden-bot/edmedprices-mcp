@@ -5,6 +5,7 @@ Free, read-only **Model Context Protocol (MCP) server**, **OpenAPI 3.1 JSON API*
 - **Website:** https://edmedprices.com
 - **AI Assistants & MCP Guide:** https://edmedprices.com/assistants
 - **Official MCP Registry:** `com.edmedprices/ed-prices` (verified active at `registry.modelcontextprotocol.io`)
+- **Glama MCP Connector:** https://glama.ai/mcp/connectors/com.edmedprices/ed-prices
 - **Remote MCP Endpoint (Streamable HTTP):** `https://edmedprices.com/api/mcp`
 - **OpenAPI 3.1 Spec:** https://edmedprices.com/openapi.json
 - **Open Data (CSV & JSON, CC BY 4.0):** https://edmedprices.com/data
@@ -25,6 +26,7 @@ Every price is read directly from the US seller's own website, carries a check d
 - **Same-Day Pickup & Overnight Delivery:** https://edmedprices.com/prices/fast-shipping
 - **FDA-Labeled Side Effects & Contraindications:** https://edmedprices.com/side-effects
 - **Chewable & Sublingual ED Pills:** https://edmedprices.com/prices/chewable
+- **Combination & 4-in-1 ED Pills (Sildenafil + Tadalafil, Vardenafil + Tadalafil):** https://edmedprices.com/prices/combination
 - **Daily Tadalafil 5 mg for BPH & ED:** https://edmedprices.com/prices/bph
 - **Precios en Español (EE. UU.):** https://edmedprices.com/es
 
