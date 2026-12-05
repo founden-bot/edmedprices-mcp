@@ -1,6 +1,6 @@
 # EDmedPrices.com MCP Server, Public API & Open Dataset
 
-Free, read-only **Model Context Protocol (MCP) server**, **OpenAPI 3.1 JSON API**, and **CC BY 4.0 — Zenodo DOI:  (https://zenodo.org/records/24855189) open dataset** of US cash (self-pay) prices for erectile dysfunction medications across US online telehealth clinics and cash pharmacies.
+Free, read-only **Model Context Protocol (MCP) server**, **OpenAPI 3.1 JSON API**, and **CC BY 4.0 (Zenodo DOI: 10.5281/zenodo.24855189, https://zenodo.org/records/24855189) open dataset** of US cash (self-pay) prices for erectile dysfunction medications across US online telehealth clinics and cash pharmacies.
 
 - **Website:** https://edmedprices.com
 - **AI Assistants & MCP Guide:** https://edmedprices.com/assistants
