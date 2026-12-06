@@ -21,6 +21,10 @@ Every price is read directly from the US seller's own website, carries a check d
 - **Vardenafil (generic Levitra):** https://edmedprices.com/prices/vardenafil
 - **Avanafil (generic Stendra):** https://edmedprices.com/prices/avanafil
 - **Brand Viagra & Brand Cialis:** https://edmedprices.com/prices/viagra and https://edmedprices.com/prices/cialis
+- **Viagra vs Cialis (price per dose, onset and duration from the FDA labels):** https://edmedprices.com/compare/viagra-vs-cialis
+- **Sildenafil vs Tadalafil:** https://edmedprices.com/compare/sildenafil-vs-tadalafil
+- **Every ED Seller (prices, visit fees, states served, how to cancel):** https://edmedprices.com/providers
+- **HSA & FSA Rules for ED Medication:** https://edmedprices.com/prices/hsa-fsa
 - **Verified Seller Promo Codes & Deals:** https://edmedprices.com/prices/deals
 - **Prescription Refills, Pharmacy Transfers & Renewal Visits:** https://edmedprices.com/prices/refills
 - **Same-Day Pickup & Overnight Delivery:** https://edmedprices.com/prices/fast-shipping
