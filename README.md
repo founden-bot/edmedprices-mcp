@@ -77,6 +77,7 @@ curl "https://edmedprices.com/api/v1/medications"
 
 - CSV: `https://edmedprices.com/data/ed-cash-prices.csv`
 - JSON: `https://edmedprices.com/data/ed-cash-prices.json`
+- Interactive monthly & annual cost calculator: [edmedprices.com/prices/calculator](https://edmedprices.com/prices/calculator)
 
 ## License & Medical Notice
 
