@@ -20,6 +20,7 @@ Every price is read directly from the US seller's own website, carries a check d
 - **Daily Tadalafil (2.5 mg & 5 mg):** https://edmedprices.com/prices/daily-tadalafil
 - **Vardenafil (generic Levitra):** https://edmedprices.com/prices/vardenafil
 - **Avanafil (generic Stendra):** https://edmedprices.com/prices/avanafil
+- **Prices by Strength:** sildenafil [20 mg](https://edmedprices.com/prices/sildenafil/20-mg), [25 mg](https://edmedprices.com/prices/sildenafil/25-mg), [50 mg](https://edmedprices.com/prices/sildenafil/50-mg), [100 mg](https://edmedprices.com/prices/sildenafil/100-mg); tadalafil [5 mg](https://edmedprices.com/prices/tadalafil/5-mg), [10 mg](https://edmedprices.com/prices/tadalafil/10-mg), [20 mg](https://edmedprices.com/prices/tadalafil/20-mg)
 - **Brand Viagra & Brand Cialis:** https://edmedprices.com/prices/viagra and https://edmedprices.com/prices/cialis
 - **Viagra vs Cialis (price per dose, onset and duration from the FDA labels):** https://edmedprices.com/compare/viagra-vs-cialis
 - **Sildenafil vs Tadalafil:** https://edmedprices.com/compare/sildenafil-vs-tadalafil
