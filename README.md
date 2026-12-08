@@ -26,3 +26,10 @@ Free, keyless, read-only Streamable HTTP Model Context Protocol (MCP) server for
 - `GET https://edmedprices.com/api/v1/medications`
 
 Full documentation: https://edmedprices.com/assistants
+
+## Additional Open Resources (2027)
+
+- **30-Second Privacy-First ED Cost Matcher:** https://edmedprices.com/matcher
+- **Interactive Monthly & 12-Month ED Cost Calculator:** https://edmedprices.com/prices/calculator
+- **Full Machine-Readable Handbook (`/llms-full.txt`):** https://edmedprices.com/llms-full.txt
+- **2027 US Generic Sildenafil & Tadalafil Per-Pill Price Dataset (CC BY 4.0):** https://github.com/founden-bot/us-ed-medication-prices (GitHub Pages: https://founden-bot.github.io/us-ed-medication-prices/)
