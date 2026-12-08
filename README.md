@@ -61,7 +61,7 @@ https://edmedprices.com/api/mcp
 ### Available MCP Tools
 
 1. `find_ed_prices`: Lowest current US cash prices for sildenafil, tadalafil, daily tadalafil, Viagra, Cialis, vardenafil, avanafil, or combination chews, optionally filtered by US state (`state`) or online clinics with clinician review included (`prescription_included`).
-2. `find_seller_ed_prices`: Current prices, seller facts (visit fee, shipping, cancellation, states), and verified offers for one seller (e.g. BlueChew, Hims, Ro, Strut Health, HealthRX, HealthyMale, Cost Plus Drugs).
+2. `find_seller_ed_prices`: Current prices, seller facts (visit fee, shipping, cancellation, states), and verified offers for one seller (e.g. BlueChew, Hims, Ro, Strut Health, HealthRX, HealthyMale, Vital Step, Cost Plus Drugs).
 3. `list_ed_medications`: Overview of every ED medication tracked with lowest clinic and cash-pharmacy prices.
 4. `find_ed_deals_and_refills`: Verified promo codes (`deals`), prescription transfer rules and renewal visits (`refills`), same-day/overnight shipping (`fast_shipping`), free online visits (`free_consultation`), and HSA/FSA rules (`hsa_fsa`).
 
