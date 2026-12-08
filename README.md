@@ -30,6 +30,7 @@ Full documentation: https://edmedprices.com/assistants
 ## Additional Open Resources (2027)
 
 - **30-Second Privacy-First ED Cost Matcher:** https://edmedprices.com/matcher
+- Verified ED brand promo codes & per-pill audit: https://edmedprices.com/codes
 - **Interactive Monthly & 12-Month ED Cost Calculator:** https://edmedprices.com/prices/calculator
 - **Full Machine-Readable Handbook (`/llms-full.txt`):** https://edmedprices.com/llms-full.txt
 - **2027 US Generic Sildenafil & Tadalafil Per-Pill Price Dataset (CC BY 4.0):** https://github.com/founden-bot/us-ed-medication-prices (GitHub Pages: https://founden-bot.github.io/us-ed-medication-prices/)
