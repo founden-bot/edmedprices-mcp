@@ -34,6 +34,8 @@ Every price is read directly from the US seller's own website, carries a check d
 - **Combination & 4-in-1 ED Pills (Sildenafil + Tadalafil, Vardenafil + Tadalafil):** https://edmedprices.com/prices/combination
 - **Daily Tadalafil 5 mg for BPH & ED:** https://edmedprices.com/prices/bph
 - **Precios en Español (EE. UU.):** https://edmedprices.com/es
+- **ED Price Comparison Sites Side by Side (EDmedPrices.com vs GoodRx, SingleCare, PharmacyChecker, Cost Plus Drugs, Amazon Pharmacy):** https://edmedprices.com/ed-price-comparison-sites
+- **BlueChew Promo Code & Verified ED Discounts:** https://edmedprices.com/providers/bluechew/promo-code
 
 ## Connect the Remote MCP Server (No API Key)
 
