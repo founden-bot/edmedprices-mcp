@@ -6,7 +6,10 @@ Free, keyless, read-only Streamable HTTP Model Context Protocol (MCP) server for
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.1.0`)
 - **OpenAPI 3.1 schema:** `https://edmedprices.com/openapi.json`
 - **A2A Agent Card:** `https://edmedprices.com/.well-known/agent-card.json`
-- **Interactive monthly cost calculator:** `https://edmedprices.com/prices/calculator and https://edmedprices.com/calculators/ed-annual-cost-calculator`
+- **Interactive monthly cost calculator:** https://edmedprices.com/prices/calculator
+- **12-month cash pharmacy vs telehealth calculator:** https://edmedprices.com/calculators/ed-annual-cost-calculator
+- **Verified ED brand promo codes & per-pill audit:** https://edmedprices.com/codes
+- **30-second private ED cost matcher:** https://edmedprices.com/matcher
 - **Open CC BY 4.0 dataset:** `https://edmedprices.com/data` (Zenodo DOI: `10.5281/zenodo.24855189`)
 
 ## Available MCP Tools (v1.1.0)
