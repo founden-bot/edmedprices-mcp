@@ -4,11 +4,11 @@ Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tool
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
-- **MCP Server Card:** https://edmedprices.com/.well-known/mcp/server-card.json
-- **OpenAPI 3.1 REST API (keyless):** https://edmedprices.com/openapi.json (`/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, `/api/v1/calculator`)
-- **AI Assistant Docs:** https://edmedprices.com/assistants
-- **Open CC BY 4.0 Dataset (CSV/JSON):** https://edmedprices.com/data (Zenodo DOI: `10.5281/zenodo.24855189`)
-- **Interactive AI Price Search:** https://edmedprices.com/
+- **MCP Server Card:** [server-card.json](https://edmedprices.com/.well-known/mcp/server-card.json)
+- **OpenAPI 3.1 REST API (keyless):** [openapi.json](https://edmedprices.com/openapi.json) (`/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, `/api/v1/calculator`)
+- **AI Assistant Docs:** [Connect EDmedPrices.com to an AI assistant](https://edmedprices.com/assistants)
+- **Open CC BY 4.0 Dataset (CSV/JSON):** [US ED cash price downloads](https://edmedprices.com/data) (Zenodo DOI: `10.5281/zenodo.24855189`)
+- **Interactive AI Price Search:** [EDmedPrices.com](https://edmedprices.com/)
 
 ## Quick Connect (Claude Desktop, Cursor, Windsurf, ChatGPT MCP)
 
@@ -50,6 +50,10 @@ Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tool
 - [Viagra vs Cialis Price & Timing](https://edmedprices.com/compare/sildenafil-vs-tadalafil)
 - [HSA, FSA & Insurance Guide for ED Meds & BlueChew](https://edmedprices.com/prices/hsa-fsa)
 - [Verified ED Promo Codes & Deals](https://edmedprices.com/prices/deals)
+
+## Seller Price Pages
+
+Every seller the tools answer about has its own price page on EDmedPrices.com; the full list with each seller's medicines is in the [open dataset's sellers table](https://founden-bot.github.io/us-ed-medication-prices/#sellers-in-this-dataset). The most asked about: [Hims](https://edmedprices.com/providers/hims), [Ro](https://edmedprices.com/providers/ro), [BlueChew](https://edmedprices.com/providers/bluechew), [Strut Health](https://edmedprices.com/providers/strut-health), [Maximus](https://edmedprices.com/providers/maximus) and [Mark Cuban Cost Plus Drug Company](https://edmedprices.com/providers/cost-plus-drugs).
 
 ## License
 
