@@ -58,3 +58,11 @@ Every seller the tools answer about has its own price page on EDmedPrices.com; t
 ## License
 
 Data and API outputs are published under **CC BY 4.0** by O-mega Enterprise, Inc. (EDmedPrices.com).
+
+## Open-Data Archives & Companion SDK (December 2026)
+
+- **OpenAPI 3.1 Python & TypeScript SDK:** [github.com/founden-bot/edmedprices-openapi-sdk](https://github.com/founden-bot/edmedprices-openapi-sdk) ([Docs](https://founden-bot.github.io/edmedprices-openapi-sdk/))
+- **Zenodo OpenAPI/MCP Schema DOI:** [doi:10.5281/zenodo.25139343](https://zenodo.org/records/25139343)
+- **Zenodo Full 317-Quote Dataset DOI:** [doi:10.5281/zenodo.25139337](https://zenodo.org/records/25139337)
+- **Harvard Dataverse Collection:** [dataverse.harvard.edu/dataverse/edmedprices](https://dataverse.harvard.edu/dataverse/edmedprices)
+- **Live Price Comparison & Open Data:** [edmedprices.com/data](https://edmedprices.com/data) | [edmedprices.com/assistants](https://edmedprices.com/assistants)
