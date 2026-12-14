@@ -1,6 +1,6 @@
 # EDmedPrices.com Remote MCP Server (v1.14.0)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 293 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 38 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-11**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 326 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-14**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
@@ -44,9 +44,11 @@ Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tool
 
 ## Canonical Web Price Tables
 
-- [Sildenafil (Generic Viagra) Prices](https://edmedprices.com/prices/sildenafil) (from $0.19/dose pharmacy, $0.98-$1.60/dose online clinic with Rx)
-- [Tadalafil (Generic Cialis) Prices](https://edmedprices.com/prices/tadalafil) (from $0.22/dose pharmacy, $1.63-$2.54/dose online clinic with Rx)
-- [Daily Cialis (Tadalafil 5 mg) Prices](https://edmedprices.com/prices/daily-tadalafil) (from $5.83/mo pharmacy, $35/mo online)
+- [Sildenafil (Generic Viagra) Prices](https://edmedprices.com/prices/sildenafil) (from $0.06/dose cash pharmacy, $0.98-$1.60/dose online clinic with Rx)
+- [Tadalafil (Generic Cialis) Prices](https://edmedprices.com/prices/tadalafil) (from $0.22/dose cash pharmacy, $1.63-$2.40/dose online clinic with Rx)
+- [Daily Cialis (Tadalafil 5 mg) Prices](https://edmedprices.com/prices/daily-tadalafil) (from $3/mo cash pharmacy, $24.60-$35/mo online clinic with Rx)
+- [Stendra & Generic Avanafil Prices](https://edmedprices.com/prices/avanafil) (FDA-approved generic avanafil from $56.27/dose pharmacy, $59/dose online clinic; brand Stendra from $70.34/dose)
+- [Websites That Compare ED Medication Prices](https://edmedprices.com/ed-price-comparison-sites) (online clinics vs pharmacy coupons side by side)
 - [Viagra vs Cialis Price & Timing](https://edmedprices.com/compare/sildenafil-vs-tadalafil)
 - [HSA, FSA & Insurance Guide for ED Meds & BlueChew](https://edmedprices.com/prices/hsa-fsa)
 - [Verified ED Promo Codes & Deals](https://edmedprices.com/prices/deals)
@@ -54,6 +56,10 @@ Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tool
 ## Seller Price Pages
 
 Every seller the tools answer about has its own price page on EDmedPrices.com; the full list with each seller's medicines is in the [open dataset's sellers table](https://founden-bot.github.io/us-ed-medication-prices/#sellers-in-this-dataset). The most asked about: [Hims](https://edmedprices.com/providers/hims), [Ro](https://edmedprices.com/providers/ro), [BlueChew](https://edmedprices.com/providers/bluechew), [Strut Health](https://edmedprices.com/providers/strut-health), [Maximus](https://edmedprices.com/providers/maximus) and [Mark Cuban Cost Plus Drug Company](https://edmedprices.com/providers/cost-plus-drugs).
+
+## Disclosure & Medical Notice
+
+Some of the links are from our partners. We might earn a commission if you click one. EDmedPrices.com compares published US cash prices and does not sell or prescribe medication. Informational only, not medical advice.
 
 ## License
 
