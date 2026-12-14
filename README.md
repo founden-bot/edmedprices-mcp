@@ -1,5 +1,8 @@
 # EDmedPrices.com Remote MCP Server (v1.14.0)
 
+[![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
+
+
 Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 326 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-14**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
@@ -72,3 +75,10 @@ Data and API outputs are published under **CC BY 4.0** by O-mega Enterprise, Inc
 - **Zenodo Full 317-Quote Dataset DOI:** [doi:10.5281/zenodo.25139337](https://zenodo.org/records/25139337)
 - **Harvard Dataverse Collection:** [dataverse.harvard.edu/dataverse/edmedprices](https://dataverse.harvard.edu/dataverse/edmedprices)
 - **Live Price Comparison & Open Data:** [edmedprices.com/data](https://edmedprices.com/data) | [edmedprices.com/assistants](https://edmedprices.com/assistants)
+## Mirrors, Directories & Benchmark Notes (Dec 14, 2026)
+
+- **Glama Connector:** [glama.ai/mcp/connectors/com.edmedprices/ed-prices](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
+- **Official MCP Registry:** `com.edmedprices/ed-prices` (`registry.modelcontextprotocol.io`)
+- **Curated Index:** Listed in [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
+- **Internet Archive Snapshot (Dec 14, 2026, CC BY 4.0):** [archive.org/details/edmedprices-2027-us-ed-prices-v1](https://archive.org/details/edmedprices-2027-us-ed-prices-v1)
+- **Dec 14, 2026 Benchmark & 13-Seller HSA/FSA Audit:** [Dev.to write-up](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
