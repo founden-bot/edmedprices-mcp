@@ -3,7 +3,7 @@
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 326 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-14**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 325 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-15**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
