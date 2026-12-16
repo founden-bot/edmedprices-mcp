@@ -3,7 +3,7 @@
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 325 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-15**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 355 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-15**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
@@ -85,7 +85,7 @@ Data and API outputs are published under **CC BY 4.0** by O-mega Enterprise, Inc
 
 ## December 2026 US ED Price Index (Updated December 16, 2026)
 
-Live dataset backed by **337 verified cash prices across 54 US online ED clinics and cash pharmacies** ([CC BY 4.0 Open Data](https://edmedprices.com/data), [doi:10.5281/zenodo.25272319](https://zenodo.org/records/25272319)):
+Live dataset backed by **355 verified cash prices across 54 US online ED clinics and cash pharmacies** ([CC BY 4.0 Open Data](https://edmedprices.com/data), [doi:10.5281/zenodo.25272319](https://zenodo.org/records/25272319)):
 
 - **Sildenafil (generic Viagra):** from $1.00/dose online with Rx included (RedBox Rx; median clinic $2.00/dose across 18 clinics), $0.06/dose at cash pharmacies (DiRx) -> [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil)
 - **Tadalafil (generic Cialis):** from $1.00/dose online (RedBox Rx; median $2.52/dose across 15 clinics), $0.22/dose at cash pharmacies (Cost Plus Drugs) -> [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil)
