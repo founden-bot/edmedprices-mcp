@@ -82,3 +82,13 @@ Data and API outputs are published under **CC BY 4.0** by O-mega Enterprise, Inc
 - **Curated Index:** Listed in [tolkonepiu/best-of-mcp-servers](https://github.com/tolkonepiu/best-of-mcp-servers)
 - **Internet Archive Snapshot (Dec 14, 2026, CC BY 4.0):** [archive.org/details/edmedprices-2027-us-ed-prices-v1](https://archive.org/details/edmedprices-2027-us-ed-prices-v1)
 - **Dec 14, 2026 Benchmark & 13-Seller HSA/FSA Audit:** [Dev.to write-up](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
+
+## December 2026 US ED Price Index (Updated December 16, 2026)
+
+Live dataset backed by **337 verified cash prices across 54 US online ED clinics and cash pharmacies** ([CC BY 4.0 Open Data](https://edmedprices.com/data), [doi:10.5281/zenodo.25272319](https://zenodo.org/records/25272319)):
+
+- **Sildenafil (generic Viagra):** from $1.00/dose online with Rx included (RedBox Rx; median clinic $2.00/dose across 18 clinics), $0.06/dose at cash pharmacies (DiRx) -> [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil)
+- **Tadalafil (generic Cialis):** from $1.00/dose online (RedBox Rx; median $2.52/dose across 15 clinics), $0.22/dose at cash pharmacies (Cost Plus Drugs) -> [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil)
+- **Daily Tadalafil (2.5 mg / 5 mg):** from $35.00/month online (Hank; median $42.50/month), $3.00/month at cash pharmacies (DiRx) -> [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil)
+- **Standalone online ED prescriptions:** $19 (Dr. B), $29 (Amazon One Medical), $39 (Sesame) -> [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation)
+- **Full Price Index & Cheapest Clinics:** [edmedprices.com/prices](https://edmedprices.com/prices) | [edmedprices.com/cheapest/ed-meds-online](https://edmedprices.com/cheapest/ed-meds-online) | [edmedprices.com/best/online-ed-clinics](https://edmedprices.com/best/online-ed-clinics)
