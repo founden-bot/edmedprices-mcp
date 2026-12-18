@@ -3,7 +3,7 @@
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 355 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 46 online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-15**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing 380 verified US self-pay (cash) prices for erectile dysfunction prescriptions across 53 priced (59 tracked) online telehealth clinics and retail cash pharmacies (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil/Stendra, and compounded options). Every price carries its source URL, read date (latest **2026-12-18**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
@@ -83,12 +83,12 @@ Data and API outputs are published under **CC BY 4.0** by O-mega Enterprise, Inc
 - **Internet Archive Snapshot (Dec 14, 2026, CC BY 4.0):** [archive.org/details/edmedprices-2027-us-ed-prices-v1](https://archive.org/details/edmedprices-2027-us-ed-prices-v1)
 - **Dec 14, 2026 Benchmark & 13-Seller HSA/FSA Audit:** [Dev.to write-up](https://dev.to/edmedprices/us-online-ed-clinic-public-records-generic-stendra-anda-209266-dec-14-2026-cash-price-dataset-474n)
 
-## December 2026 US ED Price Index (Updated December 16, 2026)
+## December 2026 US ED Price Index (Updated December 18, 2026)
 
-Live dataset backed by **355 verified cash prices across 54 US online ED clinics and cash pharmacies** ([CC BY 4.0 Open Data](https://edmedprices.com/data), [doi:10.5281/zenodo.25272319](https://zenodo.org/records/25272319)):
+Live dataset backed by **380 verified cash prices across 53 priced (59 tracked) US online ED clinics and cash pharmacies** ([CC BY 4.0 Open Data](https://edmedprices.com/data), [doi:10.5281/zenodo.25326791](https://zenodo.org/records/25326791)):
 
-- **Sildenafil (generic Viagra):** from $1.00/dose online with Rx included (RedBox Rx; median clinic $2.00/dose across 18 clinics), $0.06/dose at cash pharmacies (DiRx) -> [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil)
-- **Tadalafil (generic Cialis):** from $1.00/dose online (RedBox Rx; median $2.52/dose across 15 clinics), $0.22/dose at cash pharmacies (Cost Plus Drugs) -> [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil)
-- **Daily Tadalafil (2.5 mg / 5 mg):** from $35.00/month online (Hank; median $42.50/month), $3.00/month at cash pharmacies (DiRx) -> [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil)
+- **Sildenafil (generic Viagra):** from $1.00/dose online with Rx included (RedBox Rx; median clinic $2.00/dose across 21 clinics), $0.06/dose at cash pharmacies (DiRx) -> [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil)
+- **Tadalafil (generic Cialis):** from $1.00/dose online (RedBox Rx; Wellorithm $1.99/dose; median $2.50/dose across 18 clinics), $0.22/dose at cash pharmacies (Cost Plus Drugs) -> [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil)
+- **Daily Tadalafil (2.5 mg / 5 mg):** from $22.67/month online (Affinity Direct; median $40.00/month), $3.00/month at cash pharmacies (DiRx) -> [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil)
 - **Standalone online ED prescriptions:** $19 (Dr. B), $29 (Amazon One Medical), $39 (Sesame) -> [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation)
 - **Full Price Index & Cheapest Clinics:** [edmedprices.com/prices](https://edmedprices.com/prices) | [edmedprices.com/cheapest/ed-meds-online](https://edmedprices.com/cheapest/ed-meds-online) | [edmedprices.com/best/online-ed-clinics](https://edmedprices.com/best/online-ed-clinics)
