@@ -1,11 +1,11 @@
-# EDmedPrices.com Remote MCP Server (v1.14.0)
+# EDmedPrices.com Remote MCP Server (v1.16.0)
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **17 read-only tools** for comparing **440 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **63 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-22**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **18 read-only tools** for comparing **440 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **63 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-22**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
-- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.14.0`)
+- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.16.0`)
 - **MCP Server Card:** [/.well-known/mcp/server-card.json](https://edmedprices.com/.well-known/mcp/server-card.json)
 - **A2A Agent Card:** [/.well-known/agent-card.json](https://edmedprices.com/.well-known/agent-card.json)
 - **OpenAPI 3.1 REST API (keyless):** [openapi.json](https://edmedprices.com/openapi.json) (`/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, `/api/v1/calculator`)
@@ -78,13 +78,14 @@ curl -s -X POST https://edmedprices.com/api/mcp \
 
 ---
 
-## Available MCP Tools (17 Read-Only Tools)
+## Available MCP Tools (18 Read-Only Tools)
 
 1. `compare_ed_med_prices`: Compare sildenafil, tadalafil, daily tadalafil, vardenafil, avanafil, Viagra, Cialis, and compounded combinations by dose, strength, channel, FDA status, and US state.
 2. `find_seller_ed_prices`: Look up any clinic or pharmacy pricing, visit fees, HSA/FSA policy, cancellation rules, and state availability.
 3. `find_ed_deals_and_refills`: Verified clinic promo codes, refill transfers, no-video clinics, state rules, and price alerts.
-4. `calculate_ed_monthly_cost` / `compare_ed_90day_refill_cost` / `calculate_ed_dose_cost`: Monthly, 90-day, and 12-month cash totals across clinics vs. cash pharmacies.
-5. `list_ed_medications` / `find_ed_prices` / `run_ed_clinic_quiz` + 8 specialized cost and state-eligibility calculators.
+4. `find_ed_treatments_when_pills_fail`: For a man whose ED pills do not work, or whose erections changed after prostate surgery, radiation or with diabetes: what pills, a vacuum pump, injections and an implant did for men like him in published studies, US cash prices, when to see his own doctor first, and who gives injections or implants in his state.
+5. `calculate_ed_monthly_cost` / `compare_ed_90day_refill_cost` / `calculate_ed_dose_cost`: Monthly, 90-day, and 12-month cash totals across clinics vs. cash pharmacies.
+6. `list_ed_medications` / `find_ed_prices` / `run_ed_clinic_quiz` + 8 specialized cost and state-eligibility calculators.
 
 ## License & Disclosure
 
