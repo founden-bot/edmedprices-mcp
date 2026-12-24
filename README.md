@@ -2,7 +2,7 @@
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **18 read-only tools** for comparing **456 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **65 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-23**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **18 read-only tools** for comparing **456 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **65 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-24**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.16.0`)
@@ -56,15 +56,15 @@ curl -s -X POST https://edmedprices.com/api/mcp \
 
 ---
 
-## January 2027 Verified US ED Cash-Price Snapshot (Audited Dec 23, 2026)
+## January 2027 Verified US ED Cash-Price Snapshot (Audited Dec 24, 2026)
 
 | Question / Category | Cash Pharmacy (Own Rx) | Online Clinic (Rx Included) | Live Comparison Page |
 |---|---|---|---|
-| **Generic Sildenafil (Viagra)** | From **$0.06/dose** (DiRx) | From **$1 per 20 mg tablet** (RedBox Rx) or **$1.50/dose** (RocketRX; clinic median **$3.95/dose**) | [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Generic Tadalafil (Cialis)** | From **$0.22/dose** (Cost Plus Drugs) | From **$1.63/dose** (Surna Health; clinic median **$3.75/dose**) | [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Daily Tadalafil (2.5 / 5 mg)** | From **$3.00/mo** (DiRx) | From **$22.67/mo** (Affinity Direct; clinic median **$47.00/mo**) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+| **Generic Sildenafil (Viagra)** | From **$0.23/dose** (Pill Pals) | From **$1 per 20 mg tablet** (RedBox Rx) or **$1.50/dose** (RocketRX; clinic median **$3.95/dose**) | [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+| **Generic Tadalafil (Cialis)** | From **$0.23/dose** (Pill Pals) | From **$1.63/dose** (Surna Health; clinic median **$3.75/dose**) | [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+| **Daily Tadalafil (2.5 / 5 mg)** | From **$11.08/mo** (Cost Plus Drugs, shipping included) | From **$22.67/mo** (Affinity Direct; clinic median **$47.00/mo**) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **Free Online Consultations** | N/A (requires own Rx) | **$0 separate visit fee** at most bundled clinics; $15-$39 standalone e-Rx | [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **No-Subscription Buying** | Single fills from $0.06/dose | One-time clinic packs (HealthyMale, MangoRx, Defy Medical, HealthRX) | [edmedprices.com/prices/no-subscription](https://edmedprices.com/prices/no-subscription?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+| **No-Subscription Buying** | Single fills from $0.23/dose | One-time clinic packs (HealthyMale, MangoRx, Defy Medical, HealthRX) | [edmedprices.com/prices/no-subscription](https://edmedprices.com/prices/no-subscription?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **HSA & FSA Eligible Sellers** | Cost Plus Drugs, Amazon, Costco | **21 verified US sellers** accept HSA/FSA cards or itemized receipts | [edmedprices.com/prices/hsa-fsa](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **Popular Clinics Compared** | BlueChew vs. Hims vs. Ro vs. RedBox Rx | Side-by-side generic vs. compounded, visit fees & public records | [edmedprices.com/best/online-ed-clinics](https://edmedprices.com/best/online-ed-clinics?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 
