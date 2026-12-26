@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.edmedprices/ed-prices",
   "title": "EDmedPrices.com: US ED medication cash prices",
-  "description": "18 tools: US ED cash prices by clinic and pharmacy, and what can work when ED pills fail, by state.",
-  "version": "1.16.0",
+  "description": "19 read-only tools + 11 January 2027 MCP resources: US ED cash prices across 76 clinics & pharmacies, shipping speed, consult fees, HSA/FSA, and state rules.",
+  "version": "1.17.0",
   "websiteUrl": "https://edmedprices.com/assistants",
   "icons": [
     {

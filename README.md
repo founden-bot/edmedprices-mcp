@@ -1,17 +1,20 @@
-# EDmedPrices.com Remote MCP Server (v1.16.0)
+# EDmedPrices.com Remote MCP Server (v1.17.0)
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **18 read-only tools** for comparing **456 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **65 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-24**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **19 read-only tools and 11 January 2027 MCP resources (`resources/list` & `resources/read`)** for comparing **514 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **76 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-25**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
-- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.16.0`)
+- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.17.0`)
 - **MCP Server Card:** [/.well-known/mcp/server-card.json](https://edmedprices.com/.well-known/mcp/server-card.json)
 - **A2A Agent Card:** [/.well-known/agent-card.json](https://edmedprices.com/.well-known/agent-card.json)
 - **OpenAPI 3.1 REST API (keyless):** [openapi.json](https://edmedprices.com/openapi.json) (`/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, `/api/v1/calculator`)
 - **Live Deals & Cash-Price RSS 2.0 Feed:** [edmedprices.com/prices/deals/feed.xml](https://edmedprices.com/prices/deals/feed.xml)
 - **Open CC BY 4.0 Dataset (CSV/JSON):** [edmedprices.com/data](https://edmedprices.com/data) (Zenodo DOI: [10.5281/zenodo.25409651](https://doi.org/10.5281/zenodo.25409651))
 - **AI Assistant Guide:** [edmedprices.com/assistants](https://edmedprices.com/assistants)
+- **Compact January 2027 AI Index (<15 KB):** [edmedprices.com/llms-jan-2027.txt](https://edmedprices.com/llms-jan-2027.txt)
+- **Zero-Parameter January 2027 JSON Feed:** [edmedprices.com/jan-2027-ed-prices.json](https://edmedprices.com/jan-2027-ed-prices.json)
+- **MCP Resources (`resources/list` & `resources/read`, 11 URIs):** `edmedprices://jan-2027/index.md`, `edmedprices://jan-2027/prices.json`, and 9 topic Markdown briefs under `edmedprices://jan-2027/ai/*.md` (`/ai/sildenafil-generic-viagra-2027.md`, `/ai/tadalafil-generic-cialis-2027.md`, `/ai/fast-shipping-ed-2027.md`, `/ai/free-consultation-ed-2027.md`, `/ai/january-2027-deductible-reset-ed.md`, `/ai/no-subscription-ed-pills-2027.md`, `/ai/chewables-mints-combinations-2027.md`, `/ai/ed-telehealth-by-state-2027.md`, `/ai/precios-de-ed-en-espanol-2027.md`)
 
 ---
 
@@ -66,7 +69,7 @@ curl -s -X POST https://edmedprices.com/api/mcp \
 | **Daily Tadalafil (2.5 / 5 mg)** | From **$11.08/mo** (Cost Plus Drugs, shipping included) | From **$22.67/mo** (Affinity Direct; clinic median **$47.00/mo**) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **Free Online Consultations** | N/A (requires own Rx) | **$0 separate visit fee** at most bundled clinics; $15-$39 standalone e-Rx | [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **No-Subscription Buying** | Single fills from $0.23/dose | One-time clinic packs (HealthyMale, MangoRx, Defy Medical, HealthRX) | [edmedprices.com/prices/no-subscription](https://edmedprices.com/prices/no-subscription?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **HSA & FSA Eligible Sellers** | Cost Plus Drugs, Amazon, Costco | **21 verified US sellers** accept HSA/FSA cards or itemized receipts | [edmedprices.com/prices/hsa-fsa](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+| **HSA & FSA Eligible Sellers** | Cost Plus Drugs, Amazon, Costco | **27 verified US sellers** accept HSA/FSA cards or itemized receipts | [edmedprices.com/prices/hsa-fsa](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 | **Popular Clinics Compared** | BlueChew vs. Hims vs. Ro vs. RedBox Rx | Side-by-side generic vs. compounded, visit fees & public records | [edmedprices.com/best/online-ed-clinics](https://edmedprices.com/best/online-ed-clinics?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
 
 ---
