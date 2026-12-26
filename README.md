@@ -16,6 +16,7 @@ Free, keyless remote **Streamable HTTP MCP server** exposing **18 read-only tool
 ---
 
 ## Connect in 10 Seconds (Claude, ChatGPT, Gemini CLI, Cursor, Windsurf)
+- **2027 True All-In Cost Per Dose (Medication + Consultation Fee + Shipping):** [Interactive Calculator](https://edmedprices.com/prices/calculator) | [JSON Brief](https://edmedprices.com/data/ed-per-dose-2027.json) | [Markdown Brief](https://edmedprices.com/data/ed-per-dose-2027.md)
 
 ### Claude.ai (Custom Connectors) & Claude Desktop
 Add a remote MCP connector pointing to:
