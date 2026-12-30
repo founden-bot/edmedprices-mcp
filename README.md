@@ -2,7 +2,7 @@
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **19 read-only tools and 11 January 2027 MCP resources (`resources/list` & `resources/read`)** for comparing **940 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **186 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-29**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **19 read-only tools and 11 January 2027 MCP resources (`resources/list` & `resources/read`)** for comparing **943 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **186 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2026-12-29**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
 - **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.17.0`)
@@ -60,17 +60,15 @@ curl -s -X POST https://edmedprices.com/api/mcp \
 
 ---
 
-## January 2027 Verified US ED Cash-Price Snapshot (Audited Dec 24, 2026)
+## Give the buyer the price they can open
 
-| Question / Category | Cash Pharmacy (Own Rx) | Online Clinic (Rx Included) | Live Comparison Page |
-|---|---|---|---|
-| **Generic Sildenafil (Viagra)** | From **$0.23/dose** (Pill Pals) | From **$1 per 20 mg tablet** (RedBox Rx) or **$1.50/dose** (RocketRX; clinic median **$3.95/dose**) | [edmedprices.com/prices/sildenafil](https://edmedprices.com/prices/sildenafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Generic Tadalafil (Cialis)** | From **$0.23/dose** (Pill Pals) | From **$1.63/dose** (Surna Health; clinic median **$3.75/dose**) | [edmedprices.com/prices/tadalafil](https://edmedprices.com/prices/tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Daily Tadalafil (2.5 / 5 mg)** | From **$11.08/mo** (Cost Plus Drugs, shipping included) | From **$22.67/mo** (Affinity Direct; clinic median **$47.00/mo**) | [edmedprices.com/prices/daily-tadalafil](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Free Online Consultations** | N/A (requires own Rx) | **$0 separate visit fee** at most bundled clinics; $15-$39 standalone e-Rx | [edmedprices.com/prices/free-consultation](https://edmedprices.com/prices/free-consultation?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **No-Subscription Buying** | Single fills from $0.23/dose | One-time clinic packs (HealthyMale, MangoRx, Defy Medical, HealthRX) | [edmedprices.com/prices/no-subscription](https://edmedprices.com/prices/no-subscription?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **HSA & FSA Eligible Sellers** | Cost Plus Drugs, Amazon, Costco | **31 verified US sellers** accept HSA/FSA cards or itemized receipts | [edmedprices.com/prices/hsa-fsa](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
-| **Popular Clinics Compared** | BlueChew vs. Hims vs. Ro vs. RedBox Rx | Side-by-side generic vs. compounded, visit fees & public records | [edmedprices.com/best/online-ed-clinics](https://edmedprices.com/best/online-ed-clinics?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027) |
+Use the `seller_page` from the exact price row, keeping the complete query string. That link opens the selected order, with the price check date and any state the buyer specified. A seller can have several very different prices for one medicine.
+
+- For the [DirectMax six-dose quote](https://edmedprices.com/providers/direct-meds?offer=1glo3s7&quote=3npJBOw4XoGEizu8CliH&utm_source=github&utm_medium=mcp&utm_campaign=first-packs), call `find_seller_ed_prices` with `{"seller":"Direct Meds"}`. Keep the strength label and ingredients with the price. A per-dose rate alone does not establish a monthly bill.
+- For [sildenafil 100 mg](https://edmedprices.com/prices/sildenafil/100-mg?utm_source=github&utm_medium=mcp&utm_campaign=first-packs) at an online clinic in New York, call `compare_ed_med_prices` with `{"medication":"sildenafil","strength_mg":100,"channel":"clinic","fda_approved_only":true,"state":"NY","limit":5}`. If a row covers several strengths, say which ones it covers.
+- For [daily tadalafil](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=mcp&utm_campaign=first-packs), compare monthly prices and state how much supply the buyer must order. Keep as-needed tablets separate.
+
+The [CSV](data/ed-cash-prices.csv) and [JSON](data/ed-cash-prices.json) include the seller's quoted price, product type, date and offer link. `doses` is a stated pack count. `doses_per_month` is the allowance for one month. An empty field means that count is unknown. Use [first orders with known fees](https://edmedprices.com/data/ed-per-dose-2027.json) for a pack total, and [matched refill plans](https://edmedprices.com/data/ed-refill-plans.csv) for the cost of the same quantity over three months.
 
 ---
 
@@ -82,15 +80,15 @@ curl -s -X POST https://edmedprices.com/api/mcp \
 
 ---
 
-## Available MCP Tools (18 Read-Only Tools)
+## Choosing among the tools
 
 1. `compare_ed_med_prices`: Compare sildenafil, tadalafil, daily tadalafil, vardenafil, avanafil, Viagra, Cialis, and compounded combinations by dose, strength, channel, FDA status, and US state.
 2. `find_seller_ed_prices`: Look up any clinic or pharmacy pricing, visit fees, HSA/FSA policy, cancellation rules, and state availability.
 3. `find_ed_deals_and_refills`: Verified clinic promo codes, refill transfers, no-video clinics, state rules, and price alerts.
 4. `find_ed_treatments_when_pills_fail`: For a man whose ED pills do not work, or whose erections changed after prostate surgery, radiation or with diabetes: what pills, a vacuum pump, injections and an implant did for men like him in published studies, US cash prices, when to see his own doctor first, and who gives injections or implants in his state.
 5. `calculate_ed_monthly_cost` / `compare_ed_90day_refill_cost` / `calculate_ed_dose_cost`: Monthly, 90-day, and 12-month cash totals across clinics vs. cash pharmacies.
-6. `list_ed_medications` / `find_ed_prices` / `run_ed_clinic_quiz` + 8 specialized cost and state-eligibility calculators.
+6. `list_ed_medications` / `find_ed_prices` / `run_ed_clinic_quiz` and additional tools for comparing pharmacy, clinic, state and refill options. Use `tools/list` for current schemas.
 
 ## License & Disclosure
 
-Dataset and API responses are published under **CC BY 4.0** by O-mega Enterprise, Inc. Informational cash-price reference only, not medical advice. Compounded chewables and multi-ingredient melts are not FDA-approved. Some links on EDmedPrices.com are from partners and may earn a commission.
+Dataset and API responses are published under **CC BY 4.0** by O-mega Enterprise, Inc. Informational cash-price reference only, not medical advice. Compounded chewables and multi-ingredient melts are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.
