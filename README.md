@@ -1,3 +1,5 @@
+> **January 1, 2027 US Deductible-Reset Cash-Price Benchmark (Audited Dec 30, 2026 — 194 US Clinics, 961 Offers):** Read the [January 2027 Deductible-Reset & HSA/FSA Report](./jan-2027-deductible-reset.md) ([GitHub Pages](https://founden-bot.github.io/edmedprices-mcp/jan-2027-deductible-reset.html)) or compare live tables on [Daily Tadalafil 5 mg](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible), [Sildenafil 100 mg](https://edmedprices.com/prices/sildenafil/100-mg?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible), and [HSA/FSA Eligible Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible).
+
 # EDmedPrices.com Remote MCP Server (v1.17.0)
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
