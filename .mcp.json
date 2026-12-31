@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "edmedprices": {
+      "type": "http",
+      "url": "https://edmedprices.com/api/mcp?client=claude"
+    }
+  }
+}

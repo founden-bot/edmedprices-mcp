@@ -1,0 +1,15 @@
+{
+  "name": "edmedprices",
+  "description": "EDmedPrices.com plugin: verified US cash prices for sildenafil, tadalafil, Viagra, Cialis, and online ED telehealth clinics.",
+  "owner": {
+    "name": "EDmedPrices.com",
+    "email": "hello@edmedprices.com"
+  },
+  "plugins": [
+    {
+      "name": "edmedprices",
+      "source": "./",
+      "description": "Compare verified US cash prices for ED medications (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil, and compounded blends) across 190+ US online clinics and cash pharmacies by dose, state, consult fee, shipping speed, and HSA/FSA terms. Free, keyless, read-only."
+    }
+  ]
+}
