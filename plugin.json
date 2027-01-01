@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "edmedprices",
   "version": "1.18.0",
-  "description": "Compare verified US cash prices for ED medications (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 5 mg, vardenafil, avanafil, and compounded blends) across 190+ US online clinics and cash pharmacies by dose, state, consult fee, shipping speed, and HSA/FSA terms. Free, keyless, read-only.",
+  "description": "Compare verified US cash prices and true 90-day & 6-month all-in costs (exposing teaser promos and fees) for ED medications across 190+ US online clinics and cash pharmacies. Free, keyless, read-only.",
   "author": {
     "name": "EDmedPrices.com",
     "email": "hello@edmedprices.com",
