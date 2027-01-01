@@ -6,7 +6,7 @@ description: "Open CC BY 4.0 cash-pay price benchmark across 194 US telehealth c
 
 # January 1, 2027 US Deductible Reset: Cash-Pay ED Medication Price Benchmark (194 US Clinics)
 
-**Snapshot audited:** December 31, 2026 | **Coverage:** 194 US telehealth clinics & cash pharmacies (982 verified ED offerings) | **License:** CC BY 4.0 (attribution: [EDmedPrices.com](https://edmedprices.com/?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible))
+**Snapshot audited:** January 1, 2027 | **Coverage:** 194 US telehealth clinics & cash pharmacies (978 verified ED offerings) | **License:** CC BY 4.0 (attribution: [EDmedPrices.com](https://edmedprices.com/?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible))
 
 When US commercial health-insurance deductibles reset to $0 on **January 1**, patients filling generic erectile dysfunction (ED) prescriptions through insurance often face retail list prices until they clear their annual deductible—and many employer plans exclude ED drugs altogether. Paying cash directly (or using pre-tax HSA/FSA funds) is frequently cheaper than an insurance-billed fill.
 
