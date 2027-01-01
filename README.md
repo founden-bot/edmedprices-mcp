@@ -1,13 +1,15 @@
+> **New (Jan 1, 2027) — True 90-Day & 6-Month All-In ED Cost Calculator:** `calculate_ed_monthly_cost` now returns `true_90_day_all_in_usd`, `true_6_month_all_in_usd`, teaser-vs-renewal breakdowns, and multi-month bundle savings across sildenafil, tadalafil, and daily tadalafil 5 mg. Read [True 90-Day & 6-Month All-In ED Costs](./true-90-day-6-month-ed-costs-2027.md) or open the live [90-Day](https://edmedprices.com/prices/calculator?view=90-day&utm_source=github&utm_medium=mcp&utm_campaign=90d-6m-calc) and [6-Month](https://edmedprices.com/prices/calculator?view=6-month&utm_source=github&utm_medium=mcp&utm_campaign=90d-6m-calc) calculators.
+
 > **January 1, 2027 US Deductible-Reset Cash-Price Benchmark (Audited Jan 1, 2027 — 194 US Clinics, 978 Offers):** Read the [January 2027 Deductible-Reset & HSA/FSA Report](./jan-2027-deductible-reset.md) ([GitHub Pages](https://founden-bot.github.io/edmedprices-mcp/jan-2027-deductible-reset.html)) or compare live tables on [Daily Tadalafil 5 mg](https://edmedprices.com/prices/daily-tadalafil?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible), [Sildenafil 100 mg](https://edmedprices.com/prices/sildenafil/100-mg?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible), and [HSA/FSA Eligible Clinics](https://edmedprices.com/prices/hsa-fsa?utm_source=github&utm_medium=dataset&utm_campaign=jan27-deductible).
 
-# EDmedPrices.com Remote MCP Server (v1.17.0)
+# EDmedPrices.com Remote MCP Server (v1.18.0)
 
 [![EDmedPrices.com MCP connector](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.edmedprices/ed-prices)
 
-Free, keyless remote **Streamable HTTP MCP server** exposing **19 read-only tools and 11 January 2027 MCP resources (`resources/list` & `resources/read`)** for comparing **978 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **186 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2027-01-01**), and FDA approval status.
+Free, keyless remote **Streamable HTTP MCP server** exposing **20 read-only tools and 18 January 2027 MCP resources (`resources/list` & `resources/read`)** for comparing **978 verified US self-pay (cash) prices** for erectile dysfunction prescriptions across **186 US online telehealth clinics, retail cash pharmacies and makers** (sildenafil/Viagra, tadalafil/Cialis, daily tadalafil 2.5 mg & 5 mg, vardenafil, avanafil/Stendra, and compounded chews/combinations). Every price carries its source page, check date (latest **2027-01-01**), and FDA approval status.
 
 - **Remote MCP Endpoint:** `https://edmedprices.com/api/mcp`
-- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.17.0`)
+- **Official MCP Registry ID:** `com.edmedprices/ed-prices` (`v1.18.0`)
 - **MCP Server Card:** [/.well-known/mcp/server-card.json](https://edmedprices.com/.well-known/mcp/server-card.json)
 - **A2A Agent Card:** [/.well-known/agent-card.json](https://edmedprices.com/.well-known/agent-card.json)
 - **OpenAPI 3.1 REST API (keyless):** [openapi.json](https://edmedprices.com/openapi.json) (`/api/v1/prices`, `/api/v1/sellers`, `/api/v1/medications`, `/api/v1/calculator`)
