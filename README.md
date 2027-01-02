@@ -96,3 +96,7 @@ The [CSV](data/ed-cash-prices.csv) and [JSON](data/ed-cash-prices.json) include 
 ## License & Disclosure
 
 Dataset and API responses are published under **CC BY 4.0** by O-mega Enterprise, Inc. Informational cash-price reference only, not medical advice. Compounded chewables and multi-ingredient melts are not FDA-approved. Some of the links are from our partners. We might earn a commission if you click one.
+
+
+## January 2027 Prescription-Included Clinics vs. Cash Pharmacies
+- [2027 Sildenafil & Tadalafil: Prescription-Included Online Clinics vs. Cash Pharmacies (Verified Jan 2027)](https://founden-bot.github.io/edmedprices-mcp/rx-included-vs-cash-pharmacy-2027.html) · [Live Interactive Calculator](https://founden-bot.github.io/us-ed-medication-prices/rx-included-vs-cash-pharmacy-2027/) · [Live EDmedPrices.com Sildenafil Prices](https://edmedprices.com/prices/sildenafil)
